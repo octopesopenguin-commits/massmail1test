@@ -1,0 +1,5 @@
+{
+  "name": "Mass Email Sender from Excel",
+  "description": "An application that allows users to upload an Excel file containing email addresses and simulates sending a mass email to them. For security reasons, this is a simulation and does not actually send emails from the browser.",
+  "requestFramePermissions": []
+}
